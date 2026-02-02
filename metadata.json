@@ -1,0 +1,9 @@
+
+{
+  "name": "ESTIMACION DE REDISEÑO",
+  "description": "Estudio de arquitectura moderno con diseño de vanguardia, rediseño por IA y presupuestos inteligentes para Guayaquil.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
